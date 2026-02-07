@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Tenebris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Tenebris</h2>
+        <nav>
+            <a class="active">Tasks</a>
+            <a>Projects</a>
+            <a>Calendar</a>
+            <a>Settings</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <header class="header">
+            <h1>Today's Tasks</h1>
+            <p>Tuesday, April 30</p>
+            <button id="addBtn">+ Add New Task</button>
+        </header>
+
+        <section class="tasks">
+            <h3>To Do</h3>
+            <ul id="todo"></ul>
+
+            <h3>In Progress</h3>
+            <ul id="progress"></ul>
+
+            <h3>Completed</h3>
+            <ul id="done"></ul>
+        </section>
+
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="right">
+        <h3>Stay Motivated</h3>
+        <p>You’re doing great. Keep going 💪</p>
+
+        <h3>Quick Notes</h3>
+        <textarea placeholder="Write something..."></textarea>
+    </aside>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
